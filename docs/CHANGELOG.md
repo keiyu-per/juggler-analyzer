@@ -70,6 +70,8 @@
 | CR-2026-017 | 2026-10-07 | UI/UX | GOGOランプのネオン質感調整＋承認プレビュー保存 | Implemented | `index.html`, `assets/css/app.css`, `docs/SPECIFICATION.md`, `docs/CHANGELOG.md`, `docs/review/gogo_neon_preview_20261007.svg` |
 | CR-2026-018 | 2026-10-07 | Feature / Docs | 共有用の使い方・レビューガイドを追加 | Implemented | `guide/index.html`, `index.html`, `docs/SPECIFICATION.md`, `docs/CHANGELOG.md` |
 
+| CR-2026-019 | 2026-11-28 | Feature / UI/UX | 機種別攻略ガイド（アコーディオン） | Implemented | index.html, assets/js/app.js, assets/js/machine-guides.js, assets/css/app.css, docs/ |
+
 ## 7. 変更詳細
 
 ### CR-2026-001 — Juggler Analyzer v0.1 初期実装
@@ -357,3 +359,11 @@ CRステータスは、コード実装と静的・ロジック検証まで完了
 - **対象ファイル:** `guide/index.html`, `index.html`, `docs/SPECIFICATION.md`, `docs/CHANGELOG.md`
 - **データ互換性:** 影響なし
 - **確認項目:** iPhone表示、アプリへの戻りリンク、説明と現行仕様の整合、共有URLから直接アクセス可能であること。
+
+### CR-2026-019 — 機種別攻略ガイド
+- **日付:** 2026-11-28
+- **Status:** Implemented（iPhone実機・公開反映確認待ち）
+- **関連:** BL-013。レビューにより独立タブから機種選択欄直下のアコーディオンへ変更し承認。
+- **変更後:** 選択機種連動の説明・重要度・設定表・グラフ・試行数例・出典。その他はデータなし。
+- **影響:** 表示のみ。分析ロジック・機種基準値・保存形式は変更なし。
+- **確認:** 静的な変更内容・10機種IDの対応・DOM参照を確認。ブラウザ実機回帰確認は未実施。

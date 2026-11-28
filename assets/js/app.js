@@ -1,5 +1,6 @@
 import { MACHINES, MACHINE_ORDER, resolveMachineKey } from "./machines.js";
 import { evaluateMachine, rateText } from "./analysis.js";
+import { renderMachineGuide } from "./machine-guides.js?v=20261128-1";
 import { PROMPT_TYPES, buildPrompt } from "./prompts.js";
 import {
   loadMachine,
@@ -68,6 +69,8 @@ function syncMachineUI() {
 
   $("otherWrap").classList.toggle("hidden", machine !== "other");
   $("machineDataNote").textContent = MACHINES[machine].grapeNote;
+  $("machineGuideLabel").textContent = MACHINES[machine].short;
+  renderMachineGuide($("machineGuideContent"), machine, MACHINES[machine]);
   saveMachine(machine);
 }
 
@@ -339,6 +342,14 @@ $("newSession").addEventListener("click", () => {
   $("grapeFloat").classList.remove("hidden");
   syncGrapeFloat();
   renderHistory();
+});
+
+$("machineGuide").addEventListener("toggle", () => {
+  document.body.classList.toggle("machine-guide-open", $("machineGuide").open);
+});
+$("machineGuideClose").addEventListener("click", () => {
+  $("machineGuide").open = false;
+  $("machineGuide").querySelector("summary").focus();
 });
 
 renderMachineGrid();

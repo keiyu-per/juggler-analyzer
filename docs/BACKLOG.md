@@ -50,7 +50,7 @@
 | BL-010 | 月次集計 | Medium | Candidate | Data / UI |
 | BL-011 | 複数台比較 | Low | Candidate | UI / Logic |
 | BL-012 | 設定配分を事前分布に使うベイズ推定 | High | Candidate | Logic |
-| BL-013 | 機種別攻略ガイド | High | Reviewing | UI / Data |
+| BL-013 | 機種別攻略ガイド | High | Promoted | UI / Data |
 
 ## 5. 詳細
 
@@ -121,7 +121,7 @@
 - **対象:** 全登録機種。その他はデータなし表示。
 - **方針:** 実戦データを保持し、説明用の重要度と統計計算を分離する。
 - **レビュー仕様案:** [BL-013-machine-guide.md](review/BL-013-machine-guide.md)
-- **状態:** レビュー承認待ち。CR化・実装は承認後。
+- **状態:** レビュー承認済み。関連CR: CR-2026-019。
 
 ## 6. CRへの昇格ルール
 

@@ -236,3 +236,26 @@ footer{color:var(--muted);font-size:10px;line-height:1.55;margin-top:14px}
 .gq-reg{background:linear-gradient(180deg,#f06cc8,#9f326f);box-shadow:0 0 12px rgba(240,108,200,.18)}
 .gq-big:active,.gq-reg:active{transform:scale(.98);filter:brightness(1.1)}
 .gq-note{margin-top:7px;font-size:10px;line-height:1.45;color:var(--muted)}
+
+/* CR-2026-019: machine guide */
+.machine-guide{margin-top:12px;border:1px solid var(--line);border-radius:13px;background:#12161d;overflow:hidden}
+.machine-guide summary{cursor:pointer;min-height:44px;padding:12px;color:var(--accent);font-weight:800;line-height:1.5;overflow-wrap:anywhere}
+.machine-guide summary span{color:var(--muted);font-size:12px;margin-left:6px}
+.machine-guide summary:focus-visible,.machine-guide button:focus-visible{outline:2px solid var(--accent);outline-offset:-3px}
+.machine-guide[open]{padding-bottom:12px}
+#machineGuideContent{padding:0 12px;font-size:13px;line-height:1.65;overflow-wrap:anywhere}
+#machineGuideContent h3{font-size:15px;margin:18px 0 6px;color:var(--text)}
+#machineGuideContent p{margin:6px 0}
+#machineGuideContent ul{padding-left:20px;margin:6px 0}
+.mg-rating{display:grid;grid-template-columns:1fr auto;gap:2px 8px;padding:7px 0;border-bottom:1px solid var(--line)}
+.mg-rating small{grid-column:1/-1;color:var(--muted)}
+.mg-stars{color:var(--warn);white-space:nowrap}
+.mg-table-wrap{overflow-x:auto}
+.mg-table{width:100%;border-collapse:collapse;font-size:12px;white-space:nowrap;font-variant-numeric:tabular-nums}
+.mg-table th,.mg-table td{padding:6px 5px;border-bottom:1px solid var(--line);text-align:right}
+.mg-table th:first-child,.mg-table td:first-child{text-align:left}
+.mg-chart{margin:10px 0}.mg-chart-row{display:grid;grid-template-columns:30px 1fr 48px;gap:6px;align-items:center;font-variant-numeric:tabular-nums;margin:3px 0}
+.mg-track{height:9px;background:var(--line);border-radius:5px;overflow:hidden}.mg-fill{height:100%;background:var(--accent)}
+.machine-guide a{color:var(--blue)}
+#machineGuideClose{display:block;width:calc(100% - 24px);margin:12px auto 0}
+.machine-guide-open .grape-float,.machine-guide-open .gogo-shortcut{display:none!important}
