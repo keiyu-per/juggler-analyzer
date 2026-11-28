@@ -72,6 +72,8 @@
 
 | CR-2026-019 | 2026-11-28 | Feature / UI/UX | 機種別攻略ガイド（アコーディオン） | Implemented | index.html, assets/js/app.js, assets/js/machine-guides.js, assets/css/app.css, docs/ |
 
+| CR-2026-020 | 2026-11-28 | UI/UX | GOGOランプを承認画像に差し替え | Implemented | index.html, assets/css/app.css, assets/img/gogo-lamp.webp, docs/ |
+
 ## 7. 変更詳細
 
 ### CR-2026-001 — Juggler Analyzer v0.1 初期実装
@@ -367,3 +369,9 @@ CRステータスは、コード実装と静的・ロジック検証まで完了
 - **変更後:** 選択機種連動の説明・重要度・設定表・グラフ・試行数例・出典。その他はデータなし。
 - **影響:** 表示のみ。分析ロジック・機種基準値・保存形式は変更なし。
 - **確認:** 静的な変更内容・10機種IDの対応・DOM参照を確認。ブラウザ実機回帰確認は未実施。
+
+### CR-2026-020 — GOGOランプ承認画像の採用
+- **Status:** Implemented（実機・公開反映確認待ち）
+- **変更:** 承認済み画像を透過WebP（184×138）に軽量化し、既存GOGOボタン内へ配置。従来のCSS描画は表示に使用しない。
+- **維持:** 左上固定、押下時の入力動作、約0.36秒の発光、既存データ・分析ロジック。
+- **確認:** 転送画像のGit blob SHAがローカル変換画像と一致。iPhone表示は未確認。
